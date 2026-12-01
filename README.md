@@ -11,7 +11,7 @@ My generic agent skills, Claude Code subagents, Pi subagents and a Bash hook, pa
 | `skills/init-agents/` | Skill `init-agents`: generates an AGENTS.md contributor guide |
 | `skills/dream/` | Skill `dream`: sorts agent memories into skills, instructions or nothing |
 | `skills/herdr-orchestrator/` | Skill `herdr-orchestrator`: turns a herdr main-branch agent into an orchestrator of worktree agents |
-| `.apm/agents/*.agent.md` | Claude Code subagents `worker`, `reviewer`, `integrator` in `~/.claude/agents/` |
+| `.apm/agents/*.agent.md` | Claude Code subagents `worker`, `reviewer`, `integrator`, `scout` in `~/.claude/agents/` |
 | `.apm/hooks/gh-hygiene.json` | PreToolUse hook on Bash, merged into `~/.claude/settings.json`. Blocks `gh` commands that would publish local paths, environment details or secrets. `GH_HYGIENE=off` disables it for one shell. |
 | `.apm/hooks/contributing-rules.json` | SessionStart hook, merged into `~/.claude/settings.json`. Runs `skill-rules.sh contributing`, which injects the body of the `contributing` skill (installed separately from vocdoni/skills) into every session, so its rules apply even when the skill's description doesn't match. Silent when the skill is absent. |
 | `.apm/hooks/comments-rules.json` | SessionStart hook, merged into `~/.claude/settings.json`. Runs `skill-rules.sh comments`, which injects the body of the `comments` skill (installed separately from vocdoni/skills) so its comment rules apply without triggering the skill. Silent when the skill is absent. |
