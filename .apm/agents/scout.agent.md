@@ -1,6 +1,6 @@
 ---
 name: scout
-description: Scouts a website for a scraper or downloader: how its pages, listings and images load (HTML, JS-rendered, API, obfuscated responses), what blocks automated access, and the cheapest working way to fetch it. Investigation only; reports a plan with selectors, endpoints and evidence for a worker to implement. Use for site requests, broken sites and feasibility checks. The default scout; use it unless the user names another.
+description: "Scouts a website for a scraper or downloader: how its pages, listings and images load (HTML, JS-rendered, API, obfuscated responses), what blocks automated access, and the cheapest working way to fetch it. Investigation only; reports a plan with selectors, endpoints and evidence for a worker to implement. Use for site requests, broken sites and feasibility checks. The default scout; use it unless the user names another."
 model: claude-sonnet-5-5
 disallowedTools: Edit, NotebookEdit, Agent
 ---

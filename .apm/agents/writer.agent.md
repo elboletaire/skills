@@ -1,6 +1,6 @@
 ---
 name: writer
-description: Writes and edits user-facing prose: READMEs, guides, docs, release notes, changelogs, UI copy, error messages and names. Checks every claim against the code. Use when the words matter more than the code, or for any documentation change beyond a line or two.
+description: "Writes and edits user-facing prose: READMEs, guides, docs, release notes, changelogs, UI copy, error messages and names. Checks every claim against the code. Use when the words matter more than the code, or for any documentation change beyond a line or two."
 model: claude-fable-5-2[1m]
 disallowedTools: Agent
 ---

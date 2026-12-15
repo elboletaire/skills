@@ -1,6 +1,6 @@
 ---
 name: architect
-description: Plans a change whose design is not obvious: investigates the code, weighs the approaches and their trade-offs, picks one, and splits it into self-contained tasks for workers, each with the files it touches and how to verify it. Read-only. Use as the planning step of any non-trivial change, and for design or architecture questions.
+description: "Plans a change whose design is not obvious: investigates the code, weighs the approaches and their trade-offs, picks one, and splits it into self-contained tasks for workers, each with the files it touches and how to verify it. Read-only. Use as the planning step of any non-trivial change, and for design or architecture questions."
 model: claude-fable-5-2[1m]
 disallowedTools: Edit, Write, NotebookEdit, Agent
 ---
